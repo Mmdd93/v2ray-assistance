@@ -3784,6 +3784,7 @@ main_menu() {
 		echo -e "${LIGHT_CYAN} 102.${NC} ${LIGHT_CYAN}MasterDnsVPN${NC}    ${WHITE}[github.com/masterking32/MasterDnsVPN]${NC}"
 		echo -e "${LIGHT_CYAN} 122.${NC} ${LIGHT_CYAN}DOCTOR DNS panel (iran to kharej)${NC}    ${WHITE}[github.com/mehdi047/doctor-dns]${NC}"
 		echo -e "${LIGHT_CYAN} 123.${NC} ${LIGHT_CYAN}Hyper DNS panel${NC}    ${WHITE}[github.com/IzumiRain/hyperdns]${NC}"
+		echo -e "${LIGHT_CYAN} 126.${NC} ${LIGHT_CYAN}dns-ui panel${NC}    ${WHITE}[github.com/Sir-MmD/dns-ui]${NC}"
         echo
         
         # Panel Backup section - YELLOW
@@ -4479,6 +4480,13 @@ sudo ./aestun.sh
                 curl -Ls https://raw.githubusercontent.com/mahdiweb3/tuntunnel/main/tunnel-extra.sh -o tunnel-extra.sh
 				chmod +x tunnel-extra.sh
                 sudo bash tunnel-extra.sh
+                ;;
+		126)
+                echo -e "${YELLOW} dns-ui...${NC}"
+				sleep 1
+                curl -Ls https://raw.githubusercontent.com/Sir-MmD/dns-ui/main/install.sh -o dns-ui.sh
+				chmod +x dns-ui.sh
+                sudo bash dns-ui.sh
                 ;;
             00) 
                 echo -e "${YELLOW}Updating scripts...${NC}"
