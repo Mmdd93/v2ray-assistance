@@ -3728,6 +3728,7 @@ main_menu() {
 		echo -e "${CYAN} 121.${NC} ${CYAN}C-Tunnel ${WHITE}[github.com/CIAUB/C-Tunnel]${NC}"
 		echo -e "${CYAN} 124.${NC} ${CYAN}KARIZ-Tunnel ${WHITE}[github.com/Erfan-XRay/Kariz]${NC}"
 		echo -e "${CYAN} 125.${NC} ${CYAN}TunTunnel ${WHITE}[github.com/mahdiweb3/tuntunnel]${NC}"
+		echo -e "${CYAN} 127.${NC} ${CYAN}WatTunnel ${WHITE}[github.com/JohnWatsoon/WatTunnel]${NC}"
         echo
         # XUI section - MAGENTA
         echo -e "${MAGENTA} XUI ${NC}"
@@ -4488,6 +4489,19 @@ sudo ./aestun.sh
 				chmod +x dns-ui.sh
                 sudo bash dns-ui.sh
                 ;;
+		127)
+                echo -e "${YELLOW}C-Tunnel.sh...${NC}"
+				sleep 1
+
+				# First, try to run ctunnel directly; if not found, download and install it
+				if ! sudo wattun; then
+				    echo -e "${YELLOW}wattun command not found. Downloading and installing...${NC}"
+				    curl -Ls https://raw.githubusercontent.com/JohnWatsoon/WatTunnel/main/install.sh -o WatTunnel.sh
+				    chmod +x WatTunnel.sh
+				    sudo bash WatTunnel.sh
+				    sudo wattun
+				fi
+				;;
             00) 
                 echo -e "${YELLOW}Updating scripts...${NC}"
                 update 
