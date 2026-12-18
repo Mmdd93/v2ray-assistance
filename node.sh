@@ -4504,9 +4504,9 @@ sudo ./aestun.sh
 				fi
 				;;
 		128)
-                echo -e "${YELLOW} dns-ui...${NC}"
+                echo -e "${YELLOW} crowdsec-manager.sh...${NC}"
 				sleep 1
-                curl -Ls https://github.com/Mmdd93/v2ray-assistance/main/crowdsec-manager.sh -o crowdsec-manager.sh
+                curl -Ls https://github.com/Mmdd93/v2ray-assistance/raw/refs/heads/main/crowdsec-manager.sh -o crowdsec-manager.sh
 				chmod +x crowdsec-manager.sh
                 sudo bash crowdsec-manager.sh
                 ;;
