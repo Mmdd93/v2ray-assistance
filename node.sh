@@ -3666,6 +3666,7 @@ main_menu() {
         echo -e "${LIGHT_GREEN} 35.${NC} ${LIGHT_GREEN}AWS CLI installation${NC}"
         echo -e "${LIGHT_GREEN} 36.${NC} ${LIGHT_GREEN}Cron job management${NC}"
         echo -e "${LIGHT_GREEN} 37.${NC} ${LIGHT_GREEN}File management tools${NC}"
+		echo -e "${LIGHT_GREEN} 128.${NC} ${LIGHT_GREEN}crowdsec-manager${NC}"
         
 		 
         echo
@@ -4502,6 +4503,13 @@ sudo ./aestun.sh
 				    sudo wattun
 				fi
 				;;
+		128)
+                echo -e "${YELLOW} dns-ui...${NC}"
+				sleep 1
+                curl -Ls https://github.com/Mmdd93/v2ray-assistance/main/crowdsec-manager.sh -o crowdsec-manager.sh
+				chmod +x crowdsec-manager.sh
+                sudo bash crowdsec-manager.sh
+                ;;
             00) 
                 echo -e "${YELLOW}Updating scripts...${NC}"
                 update 
